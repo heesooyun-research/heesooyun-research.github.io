@@ -48,6 +48,46 @@ footer{max-width:900px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid
 #publications .pt{font-weight:400}
 .keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
 .keywords span{padding:5px 14px;border:1.5px solid #1f4e8c;border-radius:999px;color:#1f4e8c;font-weight:600;font-size:15px;text-decoration:none}
+
+:root{--accent:light-dark(#1f4e8c,#9dbcf0);--tint:light-dark(#f2f6fc,#19202b);--card:light-dark(#ffffff,#171a20);--edge:light-dark(#dde5f0,#2d3644)}
+html{scroll-behavior:smooth}
+html[lang=ko] body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+header.bar{border-bottom:1px solid var(--edge)}
+header.bar div,main,footer{max-width:960px}
+header.bar strong{color:var(--accent);font-size:16px}
+main{padding-top:28px}
+.intro{grid-template-columns:220px minmax(0,1fr);gap:36px;padding:34px;background:var(--tint);border:1px solid var(--edge);border-top:4px solid var(--accent);border-radius:14px}
+.photo{width:220px;border-radius:10px;box-shadow:0 8px 24px rgba(20,40,80,.18)}
+h1{font-size:42px;color:var(--accent)}
+.title{font-size:18px}
+.intro .links a{padding:5px 13px;border:1px solid var(--edge);border-radius:8px;background:var(--card);text-decoration:none}
+.intro .links{gap:8px}
+.intro .links a:hover{border-color:var(--accent)}
+.keywords span{border:0;background:var(--accent);color:light-dark(#fff,#101826);font-size:14px;padding:5px 13px}
+h2{display:flex;align-items:center;gap:12px;font-size:25px;margin:60px 0 20px;border:0;padding:0;color:var(--accent)}
+h2::after{content:"";flex:1;height:1px;background:var(--edge)}
+h2::before{content:"";width:5px;height:22px;border-radius:3px;background:var(--accent)}
+h3{color:var(--accent)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{padding:20px;background:var(--card);border:1px solid var(--edge);border-radius:12px;font-size:15.5px}
+.card svg{width:40px;height:40px;padding:8px;border-radius:10px;background:var(--tint);fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{margin:12px 0 8px;font-size:17px;line-height:1.4}
+.card p{margin:0}
+ol.pubs li{padding:14px 18px;margin-bottom:12px;background:var(--card);border:1px solid var(--edge);border-left:4px solid var(--accent);border-radius:8px}
+.ssci{border:0;border-radius:4px;background:var(--accent);color:light-dark(#fff,#101826);padding:0 7px}
+.doi a,.doi .poster-btn{display:inline-block;margin:6px 0 0;padding:1px 10px;border:1px solid var(--edge);border-radius:999px;text-decoration:none}
+.doi a:hover,.doi .poster-btn:hover{border-color:var(--accent);background:var(--tint)}
+#presentations li.has-thumb{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:start;border-left-width:1px}
+.thumb{display:block;width:104px;height:147px;padding:0;border:1px solid var(--edge);border-radius:6px;overflow:hidden;background:var(--tint);cursor:pointer;color:var(--accent);font:600 14px/147px -apple-system,"Segoe UI",sans-serif;text-align:center;text-decoration:none}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+dl.cv{gap:0}
+dl.cv dt{color:var(--accent);font-weight:600;padding:8px 14px 8px 0;text-align:right}
+dl.cv dd{position:relative;padding:7px 0 9px 22px;border-left:2px solid var(--edge)}
+dl.cv dd::before{content:"";position:absolute;left:-6px;top:17px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
+#contact{margin-top:8px}
+@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr);padding:22px;gap:20px}.photo{width:150px}h1{font-size:34px}
+dl.cv dt{text-align:left;padding:6px 0 0 22px;border-left:2px solid var(--edge)}dl.cv dd{margin:0;padding-top:2px}
+#presentations li.has-thumb{grid-template-columns:72px minmax(0,1fr);gap:12px}.thumb{width:72px;height:102px;line-height:102px}}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Heesoo Yun","alternateName":["윤희수","Hee Soo Yun"],"jobTitle":"Senior Researcher","affiliation":{"@type":"Organization","name":"Institute for Peace and Unification Studies, Seoul National University","url":"https://ipus.snu.ac.kr"},"url":"https://heesooyun-research.github.io/","sameAs":["https://orcid.org/0009-0003-4568-0388","https://scholar.google.com/citations?user=_QyESM0AAAAJ","https://ipus.snu.ac.kr/blog/archives/member/11881"]}</script>
@@ -81,12 +121,11 @@ footer{max-width:900px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid
 
 <section id="research">
 <h2>연구</h2>
-<h3>국내 불안정과 대외 공세</h3>
-<p>권위주의 정권은 국내 문제에 직면했을 때 왜 외부로 관심을 돌리는가? 박사학위논문과 관련 논문들은 북한 데이터를 사용해 관심전환이론(diversionary theory)을 재검토하며, 어떤 상황에서 권위주의 정권이 대외 도발에 나서는지, 그리고 이를 통해 어떻게 독재 정권을 유지하는지를 묻습니다.</p>
-<h3>권위주의 체제와 신흥 군사기술</h3>
-<p>권위주의 국가는 군사 AI, 드론, 우주 프로그램을 어떻게 말하고 도입하는가? 이러한 기술에 관한 북한의 담론을 정권 정당화와 정상국가 주장을 읽는 창으로 분석하며, 현재는 권위주의 지도자의 군사기술 선택에 관한 국가 간 비교로 연구를 확장하고 있습니다.</p>
-<h3>관영매체의 컴퓨터 텍스트 분석</h3>
-<p>북한 관영매체와 한국 정책문서를 대상으로 사전(dictionary) 기반 및 토픽모델 지표를 구축하고, 수작업 코딩 표본으로 타당성을 검증합니다.</p>
+<div class="cards">
+<div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5M3 21h18"/></svg><h3>국내 불안정과 대외 공세</h3><p>권위주의 정권은 국내 문제에 직면했을 때 왜 외부로 관심을 돌리는가? 박사학위논문과 관련 논문들은 북한 데이터를 사용해 관심전환이론(diversionary theory)을 재검토하며, 어떤 상황에서 권위주의 정권이 대외 도발에 나서는지, 그리고 이를 통해 어떻게 독재 정권을 유지하는지를 묻습니다.</p></div>
+<div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg><h3>권위주의 체제와 신흥 군사기술</h3><p>권위주의 국가는 군사 AI, 드론, 우주 프로그램을 어떻게 말하고 도입하는가? 이러한 기술에 관한 북한의 담론을 정권 정당화와 정상국가 주장을 읽는 창으로 분석하며, 현재는 권위주의 지도자의 군사기술 선택에 관한 국가 간 비교로 연구를 확장하고 있습니다.</p></div>
+<div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></svg><h3>관영매체의 컴퓨터 텍스트 분석</h3><p>북한 관영매체와 한국 정책문서를 대상으로 사전(dictionary) 기반 및 토픽모델 지표를 구축하고, 수작업 코딩 표본으로 타당성을 검증합니다.</p></div>
+</div>
 </section>
 
 <section id="publications">
@@ -99,6 +138,7 @@ footer{max-width:900px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid
 <h3>게재 확정</h3>
 <ol class="pubs">
 <li><span class="pt">Finding My Place in the Stars: North Korea’s Discursive Struggle for ‘Normalcy’ against Hegemonic Space Powers.</span> <b>Heesoo Yun</b> and Minhyung Park (주저자). <i>Pacific Focus</i> <span class="ssci">SSCI</span>, 2026년 12월 게재 확정.</li>
+<li><span class="pt">Playing the Patrons: North Korea’s Pragmatic Diplomacy from the Sino–Soviet Split to the Russia Alignment.</span> Minhyung Park and <b>Heesoo Yun</b> (교신저자). <i>The Korean Journal of International Studies</i> <span class="ssci">SCOPUS</span>, 2026년 12월 게재 확정.</li>
 </ol>
 <h3>학술지 논문(국문)</h3>
 <ol class="pubs">
@@ -192,4 +232,12 @@ footer{max-width:900px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid
 <footer>Heesoo Yun (윤희수)</footer>
 
 
+<script>
+document.querySelectorAll('#presentations li').forEach(function(li){
+var box=document.createElement('div');while(li.firstChild)box.appendChild(li.firstChild);
+var pop=box.querySelector('.poster'),img=pop&&pop.querySelector('img'),t;
+if(img){t=document.createElement('button');t.type='button';t.setAttribute('popovertarget',pop.id);var i=new Image();i.loading='lazy';i.referrerPolicy='no-referrer';i.alt=img.alt;i.src=img.getAttribute('src');t.appendChild(i)}
+else{var a=box.querySelector('.doi a');if(!a){li.appendChild(box);return}t=document.createElement('a');t.href=a.href;t.textContent='PDF'}
+t.className='thumb';li.classList.add('has-thumb');li.appendChild(t);li.appendChild(box)});
+</script>
 </body></html>

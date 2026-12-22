@@ -137,14 +137,14 @@ dl.cv dt{text-align:left;padding:6px 0 0 22px;border-left:2px solid var(--edge)}
 </ol>
 <h3>게재 확정</h3>
 <ol class="pubs">
-<li><span class="pt">Finding My Place in the Stars: North Korea’s Discursive Struggle for ‘Normalcy’ against Hegemonic Space Powers.</span> <b>Heesoo Yun</b> and Minhyung Park (주저자). <i>Pacific Focus</i> <span class="ssci">SSCI</span>, 2026년 12월 게재 확정.</li>
-<li><span class="pt">Playing the Patrons: North Korea’s Pragmatic Diplomacy from the Sino–Soviet Split to the Russia Alignment.</span> Minhyung Park and <b>Heesoo Yun</b> (교신저자). <i>The Korean Journal of International Studies</i> <span class="ssci">SCOPUS</span>, 2026년 12월 게재 확정.</li>
+<li><span class="pt">Finding My Place in the Stars: North Korea’s Discursive Struggle for ‘Normalcy’ against Hegemonic Space Powers.</span> <b>Heesoo Yun</b> and Minhyung Park (제1저자). <i>Pacific Focus</i> <span class="ssci">SSCI</span>, 2026년 12월 게재 확정.</li>
+<li><span class="pt">Playing the Patrons: North Korea’s Pragmatic Diplomacy from the Sino–Soviet Split to the Russia Alignment.</span> Minhyung Park and <b>Heesoo Yun</b>. <i>The Korean Journal of International Studies</i> <span class="ssci">SCOPUS</span>, 2026년 12월 게재 확정.</li>
 </ol>
 <h3>학술지 논문(국문)</h3>
 <ol class="pubs">
 <li><span class="pt">김정은 시기 북한의 재난정치와 기술-담론 결합: 재해·기후 관련 학술행사 보도 분석</span>. <b>윤희수</b>·김진원 (제1저자). 『국가안보와 전략』 26 (2): 213–244, 2026. <span class="doi"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003352482">KCI</a></span></li>
-<li><span class="pt">북한이탈주민의 보호 및 정착지원에 관한 법률과 지방자치단체 조례 간 정합성 분석</span>. <b>윤희수</b>·Sunghun Jung·Geunhyun Kim (제1저자). <i>Legislation and Policy Studies</i> 17 (2): 175–202, 2025. <span class="doi"><a href="https://doi.org/10.22809/nars.2025.17.2.006">DOI</a></span></li>
-<li><span class="pt">김정은 시대 심야열병식의 정치·군사적 의도와 특징</span>. Sok-chun Chang·<b>윤희수</b>. <i>북한학연구</i> 21 (1): 85–130, 2025. <span class="doi"><a href="https://doi.org/10.23040/kcidoi.2025.21.1.003">DOI</a></span></li>
+<li><span class="pt">북한이탈주민의 보호 및 정착지원에 관한 법률과 지방자치단체 조례 간 정합성 분석</span>. <b>윤희수</b>·정성훈·김근현 (제1저자). <i>Legislation and Policy Studies</i> 17 (2): 175–202, 2025. <span class="doi"><a href="https://doi.org/10.22809/nars.2025.17.2.006">DOI</a></span></li>
+<li><span class="pt">김정은 시대 심야열병식의 정치·군사적 의도와 특징</span>. 장석준·<b>윤희수</b>. <i>북한학연구</i> 21 (1): 85–130, 2025. <span class="doi"><a href="https://doi.org/10.23040/kcidoi.2025.21.1.003">DOI</a></span></li>
 </ol>
 <h3>보고서</h3>
 <ol class="pubs">
@@ -239,5 +239,22 @@ var pop=box.querySelector('.poster'),img=pop&&pop.querySelector('img'),t;
 if(img){t=document.createElement('button');t.type='button';t.setAttribute('popovertarget',pop.id);var i=new Image();i.loading='lazy';i.referrerPolicy='no-referrer';i.alt=img.alt;i.src=img.getAttribute('src');t.appendChild(i)}
 else{var a=box.querySelector('.doi a');if(!a){li.appendChild(box);return}t=document.createElement('a');t.href=a.href;t.textContent='PDF'}
 t.className='thumb';li.classList.add('has-thumb');li.appendChild(t);li.appendChild(box)});
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+document.querySelectorAll('#presentations a.thumb').forEach(async function(t,n){
+if(!window.pdfjsLib||!/.pdf$/i.test(t.href))return;
+pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+var page=await (await pdfjsLib.getDocument(t.href).promise).getPage(1);
+var vp=page.getViewport({scale:1200/page.getViewport({scale:1}).width});
+var c=document.createElement('canvas');c.width=vp.width;c.height=vp.height;
+await page.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;
+var src=c.toDataURL('image/jpeg',0.9),id='poster-pdf-'+n,en=document.documentElement.lang==='en';
+function img(){var i=new Image();i.src=src;i.alt=en?'Event poster':'행사 포스터';return i}
+function btn(){var b=document.createElement('button');b.type='button';b.setAttribute('popovertarget',id);return b}
+var pop=document.createElement('div');pop.id=id;pop.className='poster';pop.setAttribute('popover','');
+var close=btn();close.setAttribute('popovertargetaction','hide');close.textContent=en?'Close':'닫기';pop.append(close,img());
+var thumb=btn();thumb.className='thumb';thumb.appendChild(img());
+t.closest('li').appendChild(pop);t.replaceWith(thumb)});
 </script>
 </body></html>

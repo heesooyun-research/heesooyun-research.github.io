@@ -5,89 +5,70 @@
 <title>윤희수 | 북한 안보·군사 AI·권위주의 체제 연구</title>
 <meta name="description" content="윤희수, 서울대학교 통일평화연구원 선임연구원. 북한 안보, 군사 AI·드론, 권위주의 체제, 통일·대북정책 인식 연구.">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121212);--ink:light-dark(#1b1b1b,#e9e9e9);--mute:light-dark(#5a5a5a,#a9a9a9);--line:light-dark(#dcdcdc,#383838);--link:light-dark(#1d3d78,#a3bdf0);--soft:light-dark(#f3f3f3,#1e1e1e)}
+:root{color-scheme:light dark;--bg:light-dark(#fcfcfa,#101317);--ink:light-dark(#20262e,#e7e9ec);--mute:light-dark(#60676f,#9aa2ab);--line:light-dark(#e4e2dc,#2b313a);--link:light-dark(#1a4a85,#a3bdf0);--soft:light-dark(#f5f4f0,#1a2027);--acc:light-dark(#163a68,#9dbcf0);--gold:light-dark(#a97f1f,#d2a944)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:64px}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman","Noto Serif KR",serif;overflow-x:clip}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman","Noto Serif KR",serif;overflow-x:clip}
+html[lang=ko] body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 a{color:var(--link)}
-header.bar{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:1}
-header.bar div{max-width:900px;margin:0 auto;padding:12px 20px;display:flex;flex-wrap:wrap;gap:6px 22px;align-items:baseline;font:15px/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
-header.bar strong{font-weight:600;margin-right:auto}
-header.bar a{color:var(--ink);text-decoration:none}
-header.bar a:hover,header.bar a:focus-visible{text-decoration:underline}
-main{max-width:900px;margin:0 auto;padding:40px 20px 72px}
-.intro{display:grid;grid-template-columns:180px minmax(0,1fr);gap:32px;align-items:start}
-.photo{width:180px;height:auto;display:block}
-h1{font-size:40px;line-height:1.1;font-weight:normal;margin:0 0 6px}
-.title{color:var(--mute);margin:0 0 14px}
-.links{display:flex;flex-wrap:wrap;gap:4px 18px;font:15px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;margin:0 0 18px}
-.tags{font-size:15px;color:var(--mute);margin-top:14px}
-h2{font-size:24px;font-weight:normal;margin:52px 0 14px;padding-bottom:6px;border-bottom:1px solid var(--line)}
-h3{font-size:18px;margin:26px 0 6px}
+header.bar{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header.bar div{max-width:980px;margin:0 auto;padding:13px 24px;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:baseline;font:14px/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+header.bar strong{font-weight:700;margin-right:auto;font-size:15px;letter-spacing:.04em;color:var(--acc)}
+header.bar a{color:var(--ink);text-decoration:none;opacity:.85}
+header.bar a:hover,header.bar a:focus-visible{opacity:1;color:var(--acc);text-decoration:underline;text-underline-offset:6px}
+main{margin:0;padding:0 0 72px}
+main>section{max-width:980px;margin:0 auto;padding:0 24px}
+footer{max-width:980px;margin:0 auto;padding:26px 24px 44px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+section.intro{max-width:none;background:#132c4f linear-gradient(130deg,#0d2240 0%,#17365e 55%,#1d4876 100%);padding:58px 24px 54px}
+.intro{display:grid;grid-template-columns:212px minmax(0,648px);gap:46px;justify-content:center;align-items:center}
+.photo{width:212px;height:212px;object-fit:cover;object-position:50% 18%;display:block;border-radius:50%;border:5px solid rgba(255,255,255,.25);box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.intro,.intro p{color:#e9eef6}
+.intro a{color:#fff}
+h1{font-size:44px;line-height:1.1;font-weight:normal;margin:0 0 6px;color:#fff}
+h1 span{color:rgba(233,238,246,.75)}
+.title{color:rgba(233,238,246,.88);margin:0 0 16px;font-size:18px}
+.title a{text-decoration-color:rgba(255,255,255,.45);text-underline-offset:3px}
+.links{display:flex;flex-wrap:wrap;gap:8px;font:14px/1.5 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;margin:0 0 20px}
+.intro .links a{padding:5px 13px;border:1px solid rgba(255,255,255,.38);border-radius:6px;background:rgba(255,255,255,.07);text-decoration:none}
+.intro .links a:hover{background:rgba(255,255,255,.17)}
+.intro p{font-size:16.5px}
+.keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.keywords span{padding:4px 13px;border:1px solid rgba(255,255,255,.3);border-radius:999px;background:rgba(255,255,255,.1);color:#fff;font:600 13.5px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+h2{display:flex;align-items:center;gap:16px;margin:66px 0 26px;padding:0;border:0;font:700 14.5px/1.2 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--acc)}
+h2::before{content:"";width:34px;height:3px;background:var(--gold)}
+h2::after{content:"";flex:1;height:1px;background:var(--line)}
+h3{font:600 12.5px/1.4 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:30px 0 14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:34px}
+.card{border-top:3px solid var(--acc);padding-top:18px}
+.card svg{width:30px;height:30px;fill:none;stroke:var(--gold);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-family:inherit;font-size:17.5px;font-weight:600;line-height:1.45;letter-spacing:0;text-transform:none;color:var(--ink);margin:12px 0 8px}
+.card p{margin:0;font-size:15.5px;line-height:1.62}
 ol.pubs{list-style:none;padding:0;margin:0}
-ol.pubs li{margin:0 0 16px}
+ol.pubs li{margin:0 0 18px}
 .pt{font-weight:bold}
+#publications .pt{font-weight:400}
 .meta{color:var(--mute);font-size:15px}
-.doi{font:14px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
 .note{color:var(--mute);font-size:15px}
-dl.cv{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:8px 18px;margin:0}
-dl.cv dt{color:var(--mute);font-size:15px}
+.ssci{display:inline-block;font:700 11px/1.7 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:.05em;border:1px solid var(--gold);color:var(--gold);border-radius:3px;padding:0 6px;margin-left:4px;vertical-align:1.5px}
+.doi{font:13.5px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+.doi a,.doi .poster-btn{display:inline-block;margin:6px 0 0;padding:2px 11px;border:1px solid var(--line);border-radius:999px;color:var(--link);text-decoration:none;background:none;font:inherit;cursor:pointer}
+.doi a:hover,.doi .poster-btn:hover{border-color:var(--acc);background:var(--soft)}
+.poster-btn{color:var(--link)}
+#presentations li.has-thumb{display:grid;grid-template-columns:96px minmax(0,1fr);gap:22px;align-items:start;padding:20px 0;margin:0;border-bottom:1px solid var(--line)}
+.thumb{display:block;width:96px;height:136px;padding:0;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--soft);cursor:pointer;color:var(--acc);font:600 13px/136px -apple-system,"Segoe UI",sans-serif;text-align:center;text-decoration:none;box-shadow:0 2px 10px rgba(15,30,60,.12)}
+.thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+dl.cv{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:12px 28px;margin:0}
+dl.cv dt{font:600 14px/1.75 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;color:var(--acc);letter-spacing:.02em}
 dl.cv dd{margin:0}
-@media(max-width:640px){dl.cv{grid-template-columns:minmax(0,1fr);gap:2px}dl.cv dd{margin-bottom:10px}}
-.ssci{display:inline-block;font:600 12px/1.6 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif;border:1px solid var(--ink);padding:0 5px;margin-left:4px;vertical-align:1px}
-footer{max-width:900px;margin:0 auto;padding:24px 20px 40px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
-@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr)}.photo{width:140px}h1{font-size:34px}}
-.poster-btn{font:inherit;color:var(--link);background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 .poster{width:min(640px,94vw);max-height:92vh;overflow:auto;padding:10px;background:var(--bg);border:1px solid var(--line)}
 .poster::backdrop{background:rgba(0,0,0,.65)}
 .poster img{display:block;width:100%;height:auto}
 .poster>button{display:block;margin:0 0 8px auto;cursor:pointer}
-
 .lang{white-space:nowrap}
-#publications .pt{font-weight:400}
-.keywords{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.keywords span{padding:5px 14px;border:1.5px solid #1f4e8c;border-radius:999px;color:#1f4e8c;font-weight:600;font-size:15px;text-decoration:none}
-
-:root{--accent:light-dark(#1f4e8c,#9dbcf0);--tint:light-dark(#f2f6fc,#19202b);--card:light-dark(#ffffff,#171a20);--edge:light-dark(#dde5f0,#2d3644)}
-html{scroll-behavior:smooth}
-html[lang=ko] body{font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
-header.bar{border-bottom:1px solid var(--edge)}
-header.bar div,main,footer{max-width:960px}
-header.bar strong{color:var(--accent);font-size:16px}
-main{padding-top:28px}
-.intro{grid-template-columns:220px minmax(0,1fr);gap:36px;padding:34px;background:var(--tint);border:1px solid var(--edge);border-top:4px solid var(--accent);border-radius:14px}
-.photo{width:220px;border-radius:10px;box-shadow:0 8px 24px rgba(20,40,80,.18)}
-h1{font-size:42px;color:var(--accent)}
-.title{font-size:18px}
-.intro .links a{padding:5px 13px;border:1px solid var(--edge);border-radius:8px;background:var(--card);text-decoration:none}
-.intro .links{gap:8px}
-.intro .links a:hover{border-color:var(--accent)}
-.keywords span{border:0;background:var(--accent);color:light-dark(#fff,#101826);font-size:14px;padding:5px 13px}
-h2{display:flex;align-items:center;gap:12px;font-size:25px;margin:60px 0 20px;border:0;padding:0;color:var(--accent)}
-h2::after{content:"";flex:1;height:1px;background:var(--edge)}
-h2::before{content:"";width:5px;height:22px;border-radius:3px;background:var(--accent)}
-h3{color:var(--accent)}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
-.card{padding:20px;background:var(--card);border:1px solid var(--edge);border-radius:12px;font-size:15.5px}
-.card svg{width:40px;height:40px;padding:8px;border-radius:10px;background:var(--tint);fill:none;stroke:var(--accent);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-.card h3{margin:12px 0 8px;font-size:17px;line-height:1.4}
-.card p{margin:0}
-ol.pubs li{padding:14px 18px;margin-bottom:12px;background:var(--card);border:1px solid var(--edge);border-left:4px solid var(--accent);border-radius:8px}
-.ssci{border:0;border-radius:4px;background:var(--accent);color:light-dark(#fff,#101826);padding:0 7px}
-.doi a,.doi .poster-btn{display:inline-block;margin:6px 0 0;padding:1px 10px;border:1px solid var(--edge);border-radius:999px;text-decoration:none}
-.doi a:hover,.doi .poster-btn:hover{border-color:var(--accent);background:var(--tint)}
-#presentations li.has-thumb{display:grid;grid-template-columns:104px minmax(0,1fr);gap:18px;align-items:start;border-left-width:1px}
-.thumb{display:block;width:104px;height:147px;padding:0;border:1px solid var(--edge);border-radius:6px;overflow:hidden;background:var(--tint);cursor:pointer;color:var(--accent);font:600 14px/147px -apple-system,"Segoe UI",sans-serif;text-align:center;text-decoration:none}
-.thumb img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
-dl.cv{gap:0}
-dl.cv dt{color:var(--accent);font-weight:600;padding:8px 14px 8px 0;text-align:right}
-dl.cv dd{position:relative;padding:7px 0 9px 22px;border-left:2px solid var(--edge)}
-dl.cv dd::before{content:"";position:absolute;left:-6px;top:17px;width:10px;height:10px;border-radius:50%;background:var(--accent)}
-#contact{margin-top:8px}
-@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr);padding:22px;gap:20px}.photo{width:150px}h1{font-size:34px}
-dl.cv dt{text-align:left;padding:6px 0 0 22px;border-left:2px solid var(--edge)}dl.cv dd{margin:0;padding-top:2px}
-#presentations li.has-thumb{grid-template-columns:72px minmax(0,1fr);gap:12px}.thumb{width:72px;height:102px;line-height:102px}}
+@media(max-width:640px){.intro{grid-template-columns:minmax(0,1fr);gap:24px;justify-items:start}.photo{width:150px;height:150px}h1{font-size:33px}section.intro{padding:40px 20px 38px}main>section{padding:0 20px}
+dl.cv{grid-template-columns:minmax(0,1fr);gap:2px}dl.cv dd{margin-bottom:12px}
+#presentations li.has-thumb{grid-template-columns:72px minmax(0,1fr);gap:14px}.thumb{width:72px;height:102px;line-height:102px}}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Heesoo Yun","alternateName":["윤희수","Hee Soo Yun"],"jobTitle":"Senior Researcher","affiliation":{"@type":"Organization","name":"Institute for Peace and Unification Studies, Seoul National University","url":"https://ipus.snu.ac.kr"},"url":"https://heesooyun-research.github.io/","sameAs":["https://orcid.org/0009-0003-4568-0388","https://scholar.google.com/citations?user=_QyESM0AAAAJ","https://ipus.snu.ac.kr/blog/archives/member/11881"]}</script>
@@ -124,7 +105,7 @@ dl.cv dt{text-align:left;padding:6px 0 0 22px;border-left:2px solid var(--edge)}
 <div class="cards">
 <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17l5-6 4 3 8-9M15 5h5v5M3 21h18"/></svg><h3>국내 불안정과 대외 공세</h3><p>권위주의 정권은 국내 문제에 직면했을 때 왜 외부로 관심을 돌리는가? 박사학위논문과 관련 논문들은 북한 데이터를 사용해 관심전환이론(diversionary theory)을 재검토하며, 어떤 상황에서 권위주의 정권이 대외 도발에 나서는지, 그리고 이를 통해 어떻게 독재 정권을 유지하는지를 묻습니다.</p></div>
 <div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h10v10H7zM10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4"/></svg><h3>권위주의 체제와 신흥 군사기술</h3><p>권위주의 국가는 군사 AI, 드론, 우주 프로그램을 어떻게 말하고 도입하는가? 이러한 기술에 관한 북한의 담론을 정권 정당화와 정상국가 주장을 읽는 창으로 분석하며, 현재는 권위주의 지도자의 군사기술 선택에 관한 국가 간 비교로 연구를 확장하고 있습니다.</p></div>
-<div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></svg><h3>관영매체의 컴퓨터 텍스트 분석</h3><p>북한 관영매체와 한국 정책문서를 대상으로 사전(dictionary) 기반 및 토픽모델 지표를 구축하고, 수작업 코딩 표본으로 타당성을 검증합니다.</p></div>
+<div class="card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></svg><h3>관영매체의 컴퓨터 텍스트 분석</h3><p>북한 관영매체와 한국 정책문서를 대상으로 사전(dictionary) 기반 및 토픽모델 지표를 구축하고, 코딩 표본으로 타당성을 검증합니다.</p></div>
 </div>
 </section>
 

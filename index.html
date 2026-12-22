@@ -138,8 +138,8 @@ dl.cv dt{text-align:left;padding:6px 0 0 22px;border-left:2px solid var(--edge)}
 </ol>
 <h3>Forthcoming</h3>
 <ol class="pubs">
-<li><span class="pt">Finding My Place in the Stars: North Korea’s Discursive Struggle for ‘Normalcy’ against Hegemonic Space Powers.</span> <b>Heesoo Yun</b> (lead author) and Minhyung Park. <i>Pacific Focus</i> <span class="ssci">SSCI</span>, accepted December 2026.</li>
-<li><span class="pt">Playing the Patrons: North Korea’s Pragmatic Diplomacy from the Sino–Soviet Split to the Russia Alignment.</span> Minhyung Park and <b>Heesoo Yun</b> (corresponding author). <i>The Korean Journal of International Studies</i> <span class="ssci">SCOPUS</span>, accepted December 2026.</li>
+<li><span class="pt">Finding My Place in the Stars: North Korea’s Discursive Struggle for ‘Normalcy’ against Hegemonic Space Powers.</span> <b>Heesoo Yun</b> (first author) and Minhyung Park. <i>Pacific Focus</i> <span class="ssci">SSCI</span>, accepted December 2026.</li>
+<li><span class="pt">Playing the Patrons: North Korea’s Pragmatic Diplomacy from the Sino–Soviet Split to the Russia Alignment.</span> Minhyung Park and <b>Heesoo Yun</b>. <i>The Korean Journal of International Studies</i> <span class="ssci">SCOPUS</span>, accepted December 2026.</li>
 </ol>
 <h3>Korean-language articles</h3>
 <ol class="pubs">
@@ -238,6 +238,23 @@ var pop=box.querySelector('.poster'),img=pop&&pop.querySelector('img'),t;
 if(img){t=document.createElement('button');t.type='button';t.setAttribute('popovertarget',pop.id);var i=new Image();i.loading='lazy';i.referrerPolicy='no-referrer';i.alt=img.alt;i.src=img.getAttribute('src');t.appendChild(i)}
 else{var a=box.querySelector('.doi a');if(!a){li.appendChild(box);return}t=document.createElement('a');t.href=a.href;t.textContent='PDF'}
 t.className='thumb';li.classList.add('has-thumb');li.appendChild(t);li.appendChild(box)});
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+document.querySelectorAll('#presentations a.thumb').forEach(async function(t,n){
+if(!window.pdfjsLib||!/.pdf$/i.test(t.href))return;
+pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+var page=await (await pdfjsLib.getDocument(t.href).promise).getPage(1);
+var vp=page.getViewport({scale:1200/page.getViewport({scale:1}).width});
+var c=document.createElement('canvas');c.width=vp.width;c.height=vp.height;
+await page.render({canvasContext:c.getContext('2d'),viewport:vp}).promise;
+var src=c.toDataURL('image/jpeg',0.9),id='poster-pdf-'+n,en=document.documentElement.lang==='en';
+function img(){var i=new Image();i.src=src;i.alt=en?'Event poster':'행사 포스터';return i}
+function btn(){var b=document.createElement('button');b.type='button';b.setAttribute('popovertarget',id);return b}
+var pop=document.createElement('div');pop.id=id;pop.className='poster';pop.setAttribute('popover','');
+var close=btn();close.setAttribute('popovertargetaction','hide');close.textContent=en?'Close':'닫기';pop.append(close,img());
+var thumb=btn();thumb.className='thumb';thumb.appendChild(img());
+t.closest('li').appendChild(pop);t.replaceWith(thumb)});
 </script>
 </body>
 </html>

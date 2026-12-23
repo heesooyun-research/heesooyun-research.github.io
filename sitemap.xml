@@ -1,15 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://heesooyun-research.github.io/</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://heesooyun-research.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://heesooyun-research.github.io/ko.html"/>
+      <image:image><image:loc>https://heesooyun-research.github.io/heesoo-yun.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://heesooyun-research.github.io/ko.html</loc>
     <lastmod>2026-12-23</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://heesooyun-research.github.io/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://heesooyun-research.github.io/ko.html"/>
+      <image:image><image:loc>https://heesooyun-research.github.io/heesoo-yun.jpg</image:loc></image:image>
   </url>
 </urlset>
